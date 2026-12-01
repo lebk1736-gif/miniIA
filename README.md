@@ -1,0 +1,2 @@
+# miniIA
+minha primeira IA
